@@ -1,47 +1,47 @@
 {
  "": {
-  "date": "2026-11-16",
-  "hash": "fdcd5fb762f38295"
+  "date": "2026-11-30",
+  "hash": "0b583d92c1ccd4fd"
  },
  "actors/": {
-  "date": "2026-11-16",
-  "hash": "78436f28077a17b8"
+  "date": "2026-11-30",
+  "hash": "5389f65b8838c2e2"
  },
  "actors/academic-research/": {
-  "date": "2026-11-16",
-  "hash": "c1f2385cee6306da"
+  "date": "2026-11-30",
+  "hash": "6d305e060f0a1660"
  },
  "actors/ads-transparency/": {
   "date": "2026-11-16",
   "hash": "0dfc28ab71323371"
  },
  "actors/ai-brand-visibility/": {
-  "date": "2026-11-02",
-  "hash": "e972bf324fa23874"
+  "date": "2026-11-30",
+  "hash": "0fcd47df8465ceed"
  },
  "actors/ai-dataset-enricher/": {
-  "date": "2026-11-16",
-  "hash": "8b4fa328c6048172"
+  "date": "2026-11-30",
+  "hash": "13ce75b73b37a37e"
  },
  "actors/ai-ml-jobs/": {
-  "date": "2026-11-16",
-  "hash": "80277b9d30cd8aa3"
+  "date": "2026-11-30",
+  "hash": "70b1dbdf18e3d90d"
  },
  "actors/ai-web-extractor/": {
-  "date": "2026-11-16",
-  "hash": "1395fb1fc1e02293"
+  "date": "2026-11-30",
+  "hash": "2f37abcb1dfa4d15"
  },
  "actors/airbnb-listing-details/": {
-  "date": "2026-11-16",
-  "hash": "29d05da8b0ae8286"
+  "date": "2026-11-30",
+  "hash": "5e09ddc893f17544"
  },
  "actors/aliexpress-reviews/": {
-  "date": "2026-11-09",
-  "hash": "ad3f585dfc0bd03b"
+  "date": "2026-11-30",
+  "hash": "3fb51bf8e4e2b5e0"
  },
  "actors/aliexpress-search-scraper/": {
-  "date": "2026-11-09",
-  "hash": "dc1d59da38101f4f"
+  "date": "2026-11-30",
+  "hash": "6eb9504adbf20537"
  },
  "actors/any-url-to-markdown/": {
   "date": "2026-11-02",
@@ -52,76 +52,76 @@
   "hash": "d0ea1045c6117d20"
  },
  "actors/arbeitnow-jobs/": {
-  "date": "2026-11-16",
-  "hash": "132372e0dec4cecb"
+  "date": "2026-11-30",
+  "hash": "8166289ed2cb7700"
  },
  "actors/arbeitsagentur-jobs/": {
-  "date": "2026-11-16",
-  "hash": "c268f4d0f2de8903"
+  "date": "2026-11-30",
+  "hash": "50c06d2a8e94ffcb"
  },
  "actors/article-extractor/": {
-  "date": "2026-11-02",
-  "hash": "2d7bc129ac659722"
+  "date": "2026-11-30",
+  "hash": "13d237cdb074e952"
  },
  "actors/ashby-jobs/": {
-  "date": "2026-11-16",
-  "hash": "e2e7dcc785aa4146"
+  "date": "2026-11-30",
+  "hash": "88b49e512f96197c"
  },
  "actors/autoscout24-scraper/": {
-  "date": "2026-11-09",
-  "hash": "1279f919652daad9"
+  "date": "2026-11-30",
+  "hash": "2d1a99e654b16935"
  },
  "actors/bilibili-scraper/": {
   "date": "2026-11-02",
   "hash": "7d63a9905611ee5f"
  },
  "actors/bluesky-posts-search/": {
-  "date": "2026-11-02",
-  "hash": "3650e9f836183873"
+  "date": "2026-11-30",
+  "hash": "4c583422910de6d1"
  },
  "actors/bluesky-profile-scraper/": {
-  "date": "2026-11-16",
-  "hash": "6919416d819489da"
+  "date": "2026-11-30",
+  "hash": "91c5fbd082b33897"
  },
  "actors/brand-assets-extractor/": {
-  "date": "2026-11-02",
-  "hash": "cc4558078648f6eb"
+  "date": "2026-11-30",
+  "hash": "82ca0bdbc64e9ac4"
  },
  "actors/brazil-cnpj-lookup/": {
-  "date": "2026-11-16",
-  "hash": "cc029a880892e5dc"
+  "date": "2026-11-30",
+  "hash": "d26b457690c71a77"
  },
  "actors/broken-link-checker/": {
-  "date": "2026-11-16",
-  "hash": "35b4e9aee5cf1c69"
+  "date": "2026-11-30",
+  "hash": "af15a835d9345214"
  },
  "actors/bulk-file-downloader/": {
-  "date": "2026-11-16",
-  "hash": "e362aaf05b63873a"
+  "date": "2026-11-30",
+  "hash": "21eadd562983b95d"
  },
  "actors/bulk-image-downloader/": {
-  "date": "2026-11-09",
-  "hash": "46d7ce4a5f692e9f"
+  "date": "2026-11-30",
+  "hash": "fc9ab3c741edd0d8"
  },
  "actors/bulk-url-status-checker/": {
-  "date": "2026-11-09",
-  "hash": "81c9f98e5197c617"
+  "date": "2026-11-30",
+  "hash": "d13c77cf24a7bf76"
  },
  "actors/business-leads-with-emails/": {
-  "date": "2026-11-16",
-  "hash": "147ede1ba80a7dae"
+  "date": "2026-11-30",
+  "hash": "4b5e8894dd2d3105"
  },
  "actors/business-phone-number-list/": {
-  "date": "2026-11-16",
-  "hash": "dc7365411ff55bb8"
+  "date": "2026-11-30",
+  "hash": "62924509c76aa5cf"
  },
  "actors/business-places-data/": {
   "date": "2026-11-02",
   "hash": "8c66a1f01642b2fe"
  },
  "actors/career-page-jobs/": {
-  "date": "2026-11-16",
-  "hash": "24cbeec09144539c"
+  "date": "2026-11-30",
+  "hash": "ca2731f2dc28c950"
  },
  "actors/career-site-jobs/": {
   "date": "2026-11-16",
@@ -132,300 +132,300 @@
   "hash": "173c012e53812d0e"
  },
  "actors/chrome-web-store-scraper/": {
-  "date": "2026-11-09",
-  "hash": "76df30e5e27c75f7"
+  "date": "2026-11-30",
+  "hash": "324e66c9b8accd44"
  },
  "actors/code-runner-sandbox/": {
-  "date": "2026-11-16",
-  "hash": "f84b0cfc19759ac1"
+  "date": "2026-11-30",
+  "hash": "c66782881d99105e"
  },
  "actors/company-registry-lookup/": {
-  "date": "2026-11-16",
-  "hash": "73777b3345bc4012"
+  "date": "2026-11-30",
+  "hash": "b08817fd2c5e5155"
  },
  "actors/competitor-intel-agent/": {
-  "date": "2026-11-16",
-  "hash": "1dc0e4b5fa05e6f3"
+  "date": "2026-11-30",
+  "hash": "7a0a0a8876ae3355"
  },
  "actors/computrabajo-jobs/": {
-  "date": "2026-11-16",
-  "hash": "d7778be7d700d750"
+  "date": "2026-11-30",
+  "hash": "d67e8c8d7e7a2a6e"
  },
  "actors/contact-details-scraper/": {
-  "date": "2026-11-16",
-  "hash": "762ee3d523304ca2"
+  "date": "2026-11-30",
+  "hash": "4c855e6cfe037620"
  },
  "actors/dataset-email-report/": {
-  "date": "2026-11-16",
-  "hash": "4bdd2e709ffdfa3b"
+  "date": "2026-11-30",
+  "hash": "654be0f8f88e5594"
  },
  "actors/dataset-merge-dedupe/": {
-  "date": "2026-11-16",
-  "hash": "615f692a99cf285e"
+  "date": "2026-11-30",
+  "hash": "a4ce1f0412d0bc0b"
  },
  "actors/dataset-sql-transform/": {
-  "date": "2026-11-16",
-  "hash": "258735b336e073ff"
+  "date": "2026-11-30",
+  "hash": "267ce0b049e46c8a"
  },
  "actors/dev-community-mentions/": {
-  "date": "2026-11-16",
-  "hash": "a0dee7a9eea4ac69"
+  "date": "2026-11-30",
+  "hash": "a8866fb9da209df1"
  },
  "actors/discourse-forum-scraper/": {
-  "date": "2026-11-16",
-  "hash": "202c036e537c062b"
+  "date": "2026-11-30",
+  "hash": "7ec7a6ad1af24940"
  },
  "actors/domain-availability-checker/": {
-  "date": "2026-11-16",
-  "hash": "db89661952674b0c"
+  "date": "2026-11-30",
+  "hash": "5abbd4155c3a5ea4"
  },
  "actors/domain-email-finder/": {
-  "date": "2026-11-16",
-  "hash": "480fa7068e9a0511"
+  "date": "2026-11-30",
+  "hash": "d2b6a8e634ca9681"
  },
  "actors/domain-enrichment/": {
-  "date": "2026-11-16",
-  "hash": "21d7849be17ec6df"
+  "date": "2026-11-30",
+  "hash": "5c09f59309d9a5de"
  },
  "actors/domain-lookup/": {
-  "date": "2026-11-09",
-  "hash": "17b50a7dde11458f"
+  "date": "2026-11-30",
+  "hash": "1d44e81d125e9f27"
  },
  "actors/douyin-hot-search/": {
   "date": "2026-11-02",
   "hash": "7cc16273312101c7"
  },
  "actors/ecommerce-product-scraper/": {
-  "date": "2026-11-16",
-  "hash": "6c35b96a7cd2d9ca"
+  "date": "2026-11-30",
+  "hash": "5407fbd0ba55fb03"
  },
  "actors/efinancialcareers-jobs/": {
-  "date": "2026-11-16",
-  "hash": "035d437cd8d4a3ff"
+  "date": "2026-11-30",
+  "hash": "287f6d22b1afdcc8"
  },
  "actors/eu-tenders/": {
-  "date": "2026-11-16",
-  "hash": "5f090e63fc42dc19"
+  "date": "2026-11-30",
+  "hash": "2a7c052ea9141026"
  },
  "actors/event-scraper/": {
-  "date": "2026-11-16",
-  "hash": "52bb06dc0c586961"
+  "date": "2026-11-30",
+  "hash": "f979f7232aa1b820"
  },
  "actors/excel-to-json/": {
-  "date": "2026-11-16",
-  "hash": "1be6138df9cf605e"
+  "date": "2026-11-30",
+  "hash": "e4c0575970bf9968"
  },
  "actors/facebook-pages-data/": {
   "date": "2026-11-02",
   "hash": "8dfcb951c35d6b81"
  },
  "actors/fmcsa-carrier-search/": {
-  "date": "2026-11-16",
-  "hash": "47565a95faf1a9ac"
+  "date": "2026-11-30",
+  "hash": "5b6a0152e7fdabab"
  },
  "actors/france-company-search-siren/": {
-  "date": "2026-11-16",
-  "hash": "74aa40b46985ffca"
+  "date": "2026-11-30",
+  "hash": "629549cb91f1eb76"
  },
  "actors/fuel-prices-europe/": {
-  "date": "2026-11-16",
-  "hash": "fef2c1e55a82c696"
+  "date": "2026-11-30",
+  "hash": "0b6709c79f455e54"
  },
  "actors/gelbe-seiten-leads/": {
-  "date": "2026-11-16",
-  "hash": "c7cc93c7e15b5761"
+  "date": "2026-11-30",
+  "hash": "4e323914316f4b34"
  },
  "actors/github-repo-stats/": {
-  "date": "2026-11-16",
-  "hash": "4bbb4c818981666d"
+  "date": "2026-11-30",
+  "hash": "32689239229af2de"
  },
  "actors/google-ads-scraper/": {
-  "date": "2026-11-02",
-  "hash": "ecd9c1880638691f"
+  "date": "2026-11-30",
+  "hash": "bb45fd15a07f1533"
  },
  "actors/google-play-scraper/": {
-  "date": "2026-11-02",
-  "hash": "926e037fb44c8b3a"
+  "date": "2026-11-30",
+  "hash": "1ca3ce47711c0fe8"
  },
  "actors/google-trends/": {
   "date": "2026-11-16",
   "hash": "8f07636999a2a76d"
  },
  "actors/grants-funding-search/": {
-  "date": "2026-11-16",
-  "hash": "5a46dc4beb435c3d"
+  "date": "2026-11-30",
+  "hash": "34654c06a9319e73"
  },
  "actors/greenhouse-jobs/": {
-  "date": "2026-11-16",
-  "hash": "e286a413b31af70a"
+  "date": "2026-11-30",
+  "hash": "8253935f8b2ec697"
  },
  "actors/hacker-news-scraper/": {
-  "date": "2026-11-09",
-  "hash": "3c78fc9b38bbcec2"
+  "date": "2026-11-30",
+  "hash": "21c8f1bf1eeb9fab"
  },
  "actors/heic-to-jpg/": {
-  "date": "2026-11-16",
-  "hash": "ab8dbea5cdcd8fd3"
+  "date": "2026-11-30",
+  "hash": "5c583dc62d0ef7aa"
  },
  "actors/hn-who-is-hiring/": {
-  "date": "2026-11-16",
-  "hash": "e1da30d8e9fdb0cb"
+  "date": "2026-11-30",
+  "hash": "e9c75468e6590bb5"
  },
  "actors/home-services-contractor-leads/": {
-  "date": "2026-11-16",
-  "hash": "d55bd1fe041bc188"
+  "date": "2026-11-30",
+  "hash": "bcc2824a3922c5c8"
  },
  "actors/http-request-runner/": {
-  "date": "2026-11-16",
-  "hash": "3528e6e75c6ef0b3"
+  "date": "2026-11-30",
+  "hash": "1d66787ee823bba4"
  },
  "actors/image-converter/": {
-  "date": "2026-11-16",
-  "hash": "b0936777c6ff1e56"
+  "date": "2026-11-30",
+  "hash": "058d8c56503c3044"
  },
  "actors/image-scraper/": {
-  "date": "2026-11-02",
-  "hash": "702bb78819b1ebd4"
+  "date": "2026-11-30",
+  "hash": "27d9b3df893b9ed0"
  },
  "actors/image-to-text-ocr/": {
   "date": "2026-11-02",
   "hash": "faeaa94ff933a113"
  },
  "actors/image-upscaler/": {
-  "date": "2026-11-16",
-  "hash": "ee57d9a82938c532"
+  "date": "2026-11-30",
+  "hash": "1ec8be29100a644c"
  },
  "actors/images-to-pdf/": {
-  "date": "2026-11-16",
-  "hash": "6d748d6581f5a6c3"
+  "date": "2026-11-30",
+  "hash": "a9038fe73572b597"
  },
  "actors/internshala-jobs/": {
-  "date": "2026-11-16",
-  "hash": "7ecf2ef9d0b85cc3"
+  "date": "2026-11-30",
+  "hash": "b9e348cf3ef86a28"
  },
  "actors/job-market-analyst/": {
-  "date": "2026-11-16",
-  "hash": "1a158edb917f6ade"
+  "date": "2026-11-30",
+  "hash": "e069a70cb0d8c7a3"
  },
  "actors/kalshi-markets/": {
-  "date": "2026-11-16",
-  "hash": "c35f8487c462d035"
+  "date": "2026-11-30",
+  "hash": "8afe89d37234a9fa"
  },
  "actors/kalshi-weather-markets/": {
-  "date": "2026-11-16",
-  "hash": "bca35ee6d9f760d6"
+  "date": "2026-11-30",
+  "hash": "12328fa86528cd22"
  },
  "actors/keyword-suggestions/": {
   "date": "2026-11-02",
   "hash": "7f623137bd4c7a29"
  },
  "actors/lever-jobs/": {
-  "date": "2026-11-16",
-  "hash": "c1ac6fb690a94d0c"
+  "date": "2026-11-30",
+  "hash": "16d4a5db81da29d4"
  },
  "actors/luma-events/": {
-  "date": "2026-11-16",
-  "hash": "8ed88e398a0c4425"
+  "date": "2026-11-30",
+  "hash": "f801ae3a169e00e5"
  },
  "actors/mastodon-scraper/": {
-  "date": "2026-11-16",
-  "hash": "10a4f262212c9c27"
+  "date": "2026-11-30",
+  "hash": "b46abe1cb86f7b5b"
  },
  "actors/medium-scraper/": {
-  "date": "2026-11-16",
-  "hash": "fbbb74d2a408cf94"
+  "date": "2026-11-30",
+  "hash": "bbf8a993005ea277"
  },
  "actors/mycareersfuture-jobs/": {
-  "date": "2026-11-16",
-  "hash": "06bb04e0d20c06f7"
+  "date": "2026-11-30",
+  "hash": "7b438751af5b8759"
  },
  "actors/news-market-brief-agent/": {
-  "date": "2026-11-16",
-  "hash": "2981ec53ed788f6e"
+  "date": "2026-11-30",
+  "hash": "88968b2452db29ca"
  },
  "actors/news-search/": {
-  "date": "2026-11-16",
-  "hash": "94d5dfc84eb4c9dc"
+  "date": "2026-11-30",
+  "hash": "fb81ac451be4200e"
  },
  "actors/no-website-leads/": {
-  "date": "2026-11-09",
-  "hash": "6907880de2607faa"
+  "date": "2026-11-30",
+  "hash": "eb33d27912d64252"
  },
  "actors/ocr-to-text/": {
   "date": "2026-11-02",
   "hash": "a43e10d73af92817"
  },
  "actors/office-to-markdown/": {
-  "date": "2026-11-16",
-  "hash": "98d5a6b1fcd7bd27"
+  "date": "2026-11-30",
+  "hash": "413a8a0ca81e0e66"
  },
  "actors/oracle-hcm-jobs/": {
-  "date": "2026-11-16",
-  "hash": "5d33e9e56a934e37"
+  "date": "2026-11-30",
+  "hash": "b507be61482515aa"
  },
  "actors/otodom-scraper/": {
-  "date": "2026-11-16",
-  "hash": "7e09389f09ac18be"
+  "date": "2026-11-30",
+  "hash": "7df694b8460ff8b3"
  },
  "actors/pdf-ocr/": {
   "date": "2026-11-02",
   "hash": "f8545b18f24a2d74"
  },
  "actors/pdf-to-markdown/": {
-  "date": "2026-11-16",
-  "hash": "6bb83fcb1298af72"
+  "date": "2026-11-30",
+  "hash": "bc1652cd9d9b034d"
  },
  "actors/pdf-to-text/": {
-  "date": "2026-11-16",
-  "hash": "baba5f10f8071409"
+  "date": "2026-11-30",
+  "hash": "dea71730d8db01cf"
  },
  "actors/phone-number-validator/": {
-  "date": "2026-11-16",
-  "hash": "32817bb6f412b316"
+  "date": "2026-11-30",
+  "hash": "803febabd65bfbfd"
  },
  "actors/podcast-transcripts/": {
-  "date": "2026-11-02",
-  "hash": "1e168bfa6165ff63"
+  "date": "2026-11-30",
+  "hash": "b91b236a721d6e89"
  },
  "actors/polymarket-markets/": {
-  "date": "2026-11-16",
-  "hash": "60b981660cf0ea16"
+  "date": "2026-11-30",
+  "hash": "1771292ddbcbe1a4"
  },
  "actors/public-tenders/": {
-  "date": "2026-11-16",
-  "hash": "fa34d8ab5b3f9820"
+  "date": "2026-11-30",
+  "hash": "edfe5cd51dbd618a"
  },
  "actors/real-estate-agency-leads/": {
-  "date": "2026-11-16",
-  "hash": "90484951513c4fde"
+  "date": "2026-11-30",
+  "hash": "9860d8ecfbb6c267"
  },
  "actors/reed-jobs/": {
-  "date": "2026-11-16",
-  "hash": "9af61a27411d2bbc"
+  "date": "2026-11-30",
+  "hash": "182efc23879c83e5"
  },
  "actors/remote-jobs/": {
-  "date": "2026-11-16",
-  "hash": "fa5c6a160543fa7a"
+  "date": "2026-11-30",
+  "hash": "5185b50a43635f55"
  },
  "actors/restaurant-leads/": {
-  "date": "2026-11-16",
-  "hash": "426f40c982ab7b6a"
+  "date": "2026-11-30",
+  "hash": "b02d67c0572c76ec"
  },
  "actors/rightmove-scraper/": {
-  "date": "2026-11-16",
-  "hash": "291f792ce21f5675"
+  "date": "2026-11-30",
+  "hash": "a44992b6cd11e47f"
  },
  "actors/rss-feed-reader/": {
-  "date": "2026-11-16",
-  "hash": "69a1370d7734cd09"
+  "date": "2026-11-30",
+  "hash": "8b24623845642b3e"
  },
  "actors/sanctions-screening/": {
-  "date": "2026-11-16",
-  "hash": "8b063f18da78c039"
+  "date": "2026-11-30",
+  "hash": "cb6299fd4970bbbc"
  },
  "actors/sec-form-d/": {
-  "date": "2026-11-16",
-  "hash": "4ed72ee39859e25d"
+  "date": "2026-11-30",
+  "hash": "189e1bbebe2215d6"
  },
  "actors/seo-audit/": {
   "date": "2026-11-23",
@@ -436,124 +436,124 @@
   "hash": "3779ea1e038bf580"
  },
  "actors/sitemap-extractor/": {
-  "date": "2026-11-16",
-  "hash": "9d8f1edaa096de8f"
+  "date": "2026-11-30",
+  "hash": "4bbacc8b211898eb"
  },
  "actors/smartrecruiters-jobs/": {
-  "date": "2026-11-16",
-  "hash": "d6c4b4c3128a8985"
+  "date": "2026-11-30",
+  "hash": "54c287cadc08468f"
  },
  "actors/spotify-stream-counts/": {
-  "date": "2026-11-02",
-  "hash": "0e09bba823da7227"
+  "date": "2026-11-30",
+  "hash": "8bc27fce84769361"
  },
  "actors/startup-funding-rounds/": {
   "date": "2026-11-16",
   "hash": "2fdf714de08c75e9"
  },
  "actors/steam-game-data/": {
-  "date": "2026-11-16",
-  "hash": "9a7466ddb67265c8"
+  "date": "2026-11-30",
+  "hash": "c570ede5b67a0a41"
  },
  "actors/stock-market-news/": {
-  "date": "2026-11-16",
-  "hash": "ff0d15a50291e288"
+  "date": "2026-11-30",
+  "hash": "6133bf3626676a9d"
  },
  "actors/successfactors-jobs/": {
-  "date": "2026-11-16",
-  "hash": "4a98e8a3ac826d3d"
+  "date": "2026-11-30",
+  "hash": "90ed38d6a1deb3b5"
  },
  "actors/tech-stack-detector/": {
-  "date": "2026-11-09",
-  "hash": "2e5e4b2bb8a9b33d"
+  "date": "2026-11-30",
+  "hash": "23d5e323f92991ef"
  },
  "actors/uk-companies-house-enrichment/": {
   "date": "2026-11-02",
   "hash": "c37456803ce550c2"
  },
  "actors/uk-companies-house-search/": {
-  "date": "2026-11-16",
-  "hash": "1ec46adce3c5b3c6"
+  "date": "2026-11-30",
+  "hash": "8f0ac16b616658b0"
  },
  "actors/uk-planning-applications/": {
   "date": "2026-11-02",
   "hash": "441661790969b89d"
  },
  "actors/us-business-filings/": {
-  "date": "2026-11-16",
-  "hash": "284a02afb83f344a"
+  "date": "2026-11-30",
+  "hash": "e96fb108bdfd1688"
  },
  "actors/us-healthcare-providers/": {
-  "date": "2026-11-16",
-  "hash": "32f7b1cab1d3f441"
+  "date": "2026-11-30",
+  "hash": "008da07399a2158f"
  },
  "actors/uspto-trademark-search/": {
   "date": "2026-11-02",
   "hash": "273c9b9582c91151"
  },
  "actors/video-frame-extractor/": {
-  "date": "2026-11-02",
-  "hash": "c08b272ce1d0a454"
+  "date": "2026-11-30",
+  "hash": "f6b4f11b06684497"
  },
  "actors/wayback-snapshots/": {
   "date": "2026-11-02",
   "hash": "a477cf1233be9f87"
  },
  "actors/weather-forecast-global/": {
-  "date": "2026-11-16",
-  "hash": "24167fe39a3d2d5f"
+  "date": "2026-11-30",
+  "hash": "a555f67738815819"
  },
  "actors/web-fetch/": {
-  "date": "2026-11-16",
-  "hash": "7ee2f9725b9b9bed"
+  "date": "2026-11-30",
+  "hash": "a369bd149281a9d5"
  },
  "actors/website-change-monitor/": {
-  "date": "2026-11-16",
-  "hash": "3d50baafce3b0339"
+  "date": "2026-11-30",
+  "hash": "10f53d3c99349c56"
  },
  "actors/website-crawler/": {
-  "date": "2026-11-02",
-  "hash": "941fb81a98310239"
+  "date": "2026-11-30",
+  "hash": "13c805f42b9fe8cf"
  },
  "actors/website-qa-agent/": {
-  "date": "2026-11-16",
-  "hash": "1f1be91044859bf6"
+  "date": "2026-11-30",
+  "hash": "36386f20a12c9c40"
  },
  "actors/website-screenshot/": {
-  "date": "2026-11-16",
-  "hash": "dd990f000489917d"
+  "date": "2026-11-30",
+  "hash": "7ac45005211ba22e"
  },
  "actors/website-to-markdown/": {
-  "date": "2026-11-02",
-  "hash": "1303c0de5b9f2df3"
+  "date": "2026-11-30",
+  "hash": "a7711dd94cca5bf5"
  },
  "actors/weibo-hot-search/": {
   "date": "2026-11-02",
   "hash": "1ee614e5a624ed37"
  },
  "actors/whois-domain-lookup/": {
-  "date": "2026-11-09",
-  "hash": "b5721b4c44671c2e"
+  "date": "2026-11-30",
+  "hash": "460a807e53a22ad4"
  },
  "actors/wikipedia-scraper/": {
-  "date": "2026-11-16",
-  "hash": "7aef0c77c2cf2629"
+  "date": "2026-11-30",
+  "hash": "d2034eff405d720e"
  },
  "actors/word-to-markdown/": {
-  "date": "2026-11-16",
-  "hash": "308842f7e42f6454"
+  "date": "2026-11-30",
+  "hash": "cdda734796449def"
  },
  "actors/wordpress-posts-exporter/": {
-  "date": "2026-11-16",
-  "hash": "37ec542d97fe561a"
+  "date": "2026-11-30",
+  "hash": "3a200fc86f066124"
  },
  "actors/workday-jobs/": {
-  "date": "2026-11-16",
-  "hash": "b5d28f1456f18b28"
+  "date": "2026-11-30",
+  "hash": "4d5f6b8d76f9b345"
  },
  "actors/yc-startup-jobs/": {
-  "date": "2026-11-16",
-  "hash": "3f941b2f0bac9d93"
+  "date": "2026-11-30",
+  "hash": "987c134228281f1b"
  },
  "actors/youtube-api-scraper/": {
   "date": "2026-11-02",
@@ -568,52 +568,52 @@
   "hash": "91cdd96f025e86f2"
  },
  "actors/youtube-playlist-api/": {
-  "date": "2026-11-02",
-  "hash": "9e9d2a8740c40d50"
+  "date": "2026-11-30",
+  "hash": "a640c35944b35537"
  },
  "actors/youtube-search-api/": {
   "date": "2026-11-02",
   "hash": "d9c6a96334cc27a1"
  },
  "actors/youtube-shorts-api/": {
-  "date": "2026-11-02",
-  "hash": "1fe81265ca4b6d93"
+  "date": "2026-11-30",
+  "hash": "32fda8e895750515"
  },
  "actors/youtube-trending-api/": {
-  "date": "2026-11-09",
-  "hash": "eea9023bb0a8b0a4"
+  "date": "2026-11-30",
+  "hash": "6beade11b5deff6c"
  },
  "actors/youtube-video-details-api/": {
-  "date": "2026-11-02",
-  "hash": "c2f1d6743e962145"
+  "date": "2026-11-30",
+  "hash": "f83e352d142c39a2"
  },
  "categories/business-leads/": {
-  "date": "2026-11-16",
-  "hash": "c1714618161fe0c8"
+  "date": "2026-11-30",
+  "hash": "ab533107199deb3e"
  },
  "categories/china-trends/": {
   "date": "2026-11-02",
   "hash": "6a9aa3e80c5b5f6f"
  },
  "categories/documents-ai/": {
-  "date": "2026-11-16",
-  "hash": "bb20481750f00636"
+  "date": "2026-11-30",
+  "hash": "2c61906dd106a380"
  },
  "categories/ecommerce-apps/": {
-  "date": "2026-11-16",
-  "hash": "b06c44b8f405aa3f"
+  "date": "2026-11-30",
+  "hash": "96c1b869d053e184"
  },
  "categories/more/": {
-  "date": "2026-11-16",
-  "hash": "7b5609d468d59b4e"
+  "date": "2026-11-30",
+  "hash": "e0aaede6984b5549"
  },
  "categories/seo-marketing/": {
-  "date": "2026-11-16",
-  "hash": "1679f82f5d75dc39"
+  "date": "2026-11-30",
+  "hash": "76408dc26a82492f"
  },
  "categories/video-social/": {
-  "date": "2026-11-09",
-  "hash": "9b9c42b48f4fdb0f"
+  "date": "2026-11-30",
+  "hash": "8b16ebf44e43725f"
  },
  "guides/": {
   "date": "2026-11-02",
